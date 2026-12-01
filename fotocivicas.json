@@ -1,0 +1,2163 @@
+{
+ "version": 1,
+ "source": "https://datos.cdmx.gob.mx/dataset/fotocivicas",
+ "license": "CC-BY-4.0",
+ "attribution": "Datos: Secretaría de Seguridad Ciudadana (SSC), Portal de Datos Abiertos CDMX",
+ "sourceModified": "2026-08-28",
+ "cameras": [
+  {
+   "id": "1",
+   "kind": "point",
+   "via": "Eje 3 Sur",
+   "ubicacion": "Eje 3 Sur (Dr. Morones Prieto) y Dr. José Ma. Vértiz",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.406861,
+   "lon": -99.149428
+  },
+  {
+   "id": "2",
+   "kind": "point",
+   "via": "Fray Servando",
+   "ubicacion": "Escuela Médico Militar - José Antonio Torres Xocongo y Fray Servando Teresa de Mier",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.423568,
+   "lon": -99.131166
+  },
+  {
+   "id": "3",
+   "kind": "point",
+   "via": "Circuito Bicentenario Maestro José Vasconcelos",
+   "ubicacion": "Circuito Bicentenario Maestro José Vasconcelos y Av. Benjamín Franklin",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.407957,
+   "lon": -99.184197
+  },
+  {
+   "id": "4",
+   "kind": "point",
+   "via": "Izazaga",
+   "ubicacion": "José María Izazaga y José María Pino Suárez",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.425918,
+   "lon": -99.132917
+  },
+  {
+   "id": "5",
+   "kind": "point",
+   "via": "Universidad",
+   "ubicacion": "Eje 9 Sur Miguel Ángel de Quevedo y Av. Universidad",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.346874,
+   "lon": -99.180131
+  },
+  {
+   "id": "5-2",
+   "kind": "point",
+   "via": "Universidad",
+   "ubicacion": "Eje 9 Sur Miguel Ángel de Quevedo y Av. Universidad",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.346607,
+   "lon": -99.180692
+  },
+  {
+   "id": "6",
+   "kind": "point",
+   "via": "Zaragoza",
+   "ubicacion": "Calz Gral. Ignacio Zaragoza y Viaducto",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.408772,
+   "lon": -99.077477
+  },
+  {
+   "id": "7",
+   "kind": "point",
+   "via": "Insurgentes",
+   "ubicacion": "Insurgentes Buenavista y Eje 1 Norte",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.446385,
+   "lon": -99.153443
+  },
+  {
+   "id": "8",
+   "kind": "point",
+   "via": "Eje 1 Norte",
+   "ubicacion": "Eje 1 Norte - Insurgentes - Buenavista",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.445941,
+   "lon": -99.153184
+  },
+  {
+   "id": "8-2",
+   "kind": "point",
+   "via": "Eje 1 Norte",
+   "ubicacion": "Eje 1 Norte - Insurgentes - Buenavista",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.446385,
+   "lon": -99.153443
+  },
+  {
+   "id": "9",
+   "kind": "point",
+   "via": "Av. Instituto Politécnico Nacional",
+   "ubicacion": "Av. Instituto Politécnico Nacional y Eje 5 Nte Montevideo",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.491188,
+   "lon": -99.133574
+  },
+  {
+   "id": "10",
+   "kind": "point",
+   "via": "Calzada de Misterios",
+   "ubicacion": "Calzada de Misterios y Eje 3 Norte Av. Alfredo Robles Domínguez",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.468471,
+   "lon": -99.124941
+  },
+  {
+   "id": "11",
+   "kind": "point",
+   "via": "Chapultepec",
+   "ubicacion": "Chapultepec - Sonora - Lieja",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.421324,
+   "lon": -99.173931
+  },
+  {
+   "id": "12",
+   "kind": "point",
+   "via": "Eje 1 Norte",
+   "ubicacion": "Eje 1 Norte Mosqueta - Paseo de la Reforma y Eje Central Lázaro Cárdenas",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.444137,
+   "lon": -99.140003
+  },
+  {
+   "id": "13",
+   "kind": "point",
+   "via": "Paseo de la Reforma",
+   "ubicacion": "Paseo de la Reforma y Eje Central Lázaro Cárdenas y Eje 1 Norte Mosqueta",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.443908,
+   "lon": -99.139101
+  },
+  {
+   "id": "14",
+   "kind": "point",
+   "via": "Periférico",
+   "ubicacion": "Periférico Oriente Canal de Garay - Av. Tláhuac y San Lorenzo",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.318721,
+   "lon": -99.075577
+  },
+  {
+   "id": "15",
+   "kind": "point",
+   "via": "Eje 8 Sur Ermita Iztapalapa",
+   "ubicacion": "Eje 8 Sur Ermita Iztapalapa y Eje 6 Sur Narciso Mendoza",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.376515,
+   "lon": -99.059128
+  },
+  {
+   "id": "16",
+   "kind": "point",
+   "via": "Eje 6 Sur Narciso Mendoza",
+   "ubicacion": "Eje 6 Sur Narciso Mendoza y Eje 8 Sur Ermita Iztapalapa",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.352139,
+   "lon": -99.015352
+  },
+  {
+   "id": "17",
+   "kind": "point",
+   "via": "Marina Nacional",
+   "ubicacion": "Calz Gral. Mariano Escobedo y Av. Marina Nacional",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.448148,
+   "lon": -99.182418
+  },
+  {
+   "id": "18",
+   "kind": "point",
+   "via": "Eje 1 Oriente",
+   "ubicacion": "Eje 1 Oriente Av. del Trabajo, Eje 2 Norte Canal del Norte y Av. Circunvalación",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.452092,
+   "lon": -99.124752
+  },
+  {
+   "id": "19",
+   "kind": "point",
+   "via": "Eje 2 Norte",
+   "ubicacion": "Eje 2 Norte Canal del Norte y Av. Circunvalación y Eje 1 Oriente Av. del Trabajo",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.452092,
+   "lon": -99.124707
+  },
+  {
+   "id": "20",
+   "kind": "point",
+   "via": "Eje 1 Poniente Guerrero",
+   "ubicacion": "Eje 1 Poniente Guerrero y Eje 2 Norte Manuel González",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.456251,
+   "lon": -99.145048
+  },
+  {
+   "id": "21",
+   "kind": "point",
+   "via": "Eje 4 Oriente",
+   "ubicacion": "Eje 4 Ote. Canal Rio Churubusco y Canal de Apatlaco",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.379954,
+   "lon": -99.095682
+  },
+  {
+   "id": "22",
+   "kind": "point",
+   "via": "Taxqueña",
+   "ubicacion": "Eje 9 Sur Taxqueña y Eje 1 Oriente Canal de Miramontes",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.341127,
+   "lon": -99.137371
+  },
+  {
+   "id": "23",
+   "kind": "point",
+   "via": "Eje 1 Oriente",
+   "ubicacion": "Eje 1 Oriente Canal de Miramontes y Eje 9 Sur Taxqueña y Cerro de Teponaxtle",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.340973,
+   "lon": -99.137389
+  },
+  {
+   "id": "24",
+   "kind": "point",
+   "via": "Av. Ejército Nacional Mexicano",
+   "ubicacion": "Av. Ejército Nacional Mexicano y Anillo Periférico Boulevard Manuel Ávila Camacho",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.438951,
+   "lon": -99.213515
+  },
+  {
+   "id": "25",
+   "kind": "point",
+   "via": "Eje 5 Sur",
+   "ubicacion": "Eje 5 Sur y Anillo Periferico Oriente",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.346607,
+   "lon": -99.180692
+  },
+  {
+   "id": "26",
+   "kind": "point",
+   "via": "Eje 6 Sur",
+   "ubicacion": "Eje 6 Sur Playa Pie de la Cuesta y Eje 1 Ote. Andrés Molina Enríquez",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.377115,
+   "lon": -99.129933
+  },
+  {
+   "id": "27",
+   "kind": "point",
+   "via": "Eje Central",
+   "ubicacion": "Eje Central Lázaro Cárdenas y Av. Ricardo Flores Magón",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.449558,
+   "lon": -99.138399
+  },
+  {
+   "id": "28",
+   "kind": "point",
+   "via": "Guadalupe I. Ramirez",
+   "ubicacion": "Av. Guadalupe I. Ramírez y Prol. División del Norte",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.265928,
+   "lon": -99.114759
+  },
+  {
+   "id": "29",
+   "kind": "point",
+   "via": "Eje 6 Sur",
+   "ubicacion": "Eje 6 Sur Av. Luis Méndez y Carlos L Gracidas",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.362278,
+   "lon": -99.049156
+  },
+  {
+   "id": "30",
+   "kind": "point",
+   "via": "Revolución",
+   "ubicacion": "Eje 4 Pte. Av. Revolución y Av. Barranca del Muerto",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.363279,
+   "lon": -99.189106
+  },
+  {
+   "id": "31",
+   "kind": "point",
+   "via": "Eje 3 Poniente",
+   "ubicacion": "Eje 3 Pte. Thiers y Darwin",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.429957,
+   "lon": -99.174731
+  },
+  {
+   "id": "32",
+   "kind": "point",
+   "via": "Andrés Molina Enríquez",
+   "ubicacion": "Eje 1 Ote. Andrés Molina Enríquez y Eje 5 Sur Playa Villa del Mar",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.381404,
+   "lon": -99.129493
+  },
+  {
+   "id": "33",
+   "kind": "point",
+   "via": "Arcos de Belén",
+   "ubicacion": "Jose Maria Izazaga y Eje Central Lázaro Cárdenas",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.426584,
+   "lon": -99.141868
+  },
+  {
+   "id": "34",
+   "kind": "point",
+   "via": "Eje 2 Norte",
+   "ubicacion": "Eje 2 Norte Manuel González y Eje Central Lázaro Cárdenas",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.454718,
+   "lon": -99.138265
+  },
+  {
+   "id": "35",
+   "kind": "point",
+   "via": "Eje 3 Oriente",
+   "ubicacion": "Eje 3 Oriente Ing. Eduardo Molina y Eje 5 Norte San Juan de Aragón",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.478628,
+   "lon": -99.097819
+  },
+  {
+   "id": "36",
+   "kind": "point",
+   "via": "Pino Suárez",
+   "ubicacion": "José María Pino Suárez y Venustiano Carranza",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.430987,
+   "lon": -99.132297
+  },
+  {
+   "id": "37",
+   "kind": "point",
+   "via": "Av. Instituto Politécnico Nacional",
+   "ubicacion": "Av. Instituto Politécnico Nacional y Av. Ricarte",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.488276,
+   "lon": -99.133981
+  },
+  {
+   "id": "38",
+   "kind": "point",
+   "via": "Eje 8 Sur",
+   "ubicacion": "Eje 8 Sur Ermita Iztapalapa y Eje 5 Ote Av. Rojo Gómez",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.482184,
+   "lon": -99.133978
+  },
+  {
+   "id": "39",
+   "kind": "point",
+   "via": "Av. Constituyentes",
+   "ubicacion": "Av. Constituyentes y Gob. Gregorio Villa Gelati",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.413017,
+   "lon": -99.189798
+  },
+  {
+   "id": "40",
+   "kind": "point",
+   "via": "Av. Marina Nacional",
+   "ubicacion": "Av. Marina Nacional y Felipe Carrillo Puerto",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.452023,
+   "lon": -99.185575
+  },
+  {
+   "id": "41",
+   "kind": "point",
+   "via": "Calz. Gral. Ignacio Zaragoza",
+   "ubicacion": "Calz. Gral. Ignacio Zaragoza y Circuito Bicentenario Boulevard Puerto Aéreo",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.419933,
+   "lon": -99.095867
+  },
+  {
+   "id": "42",
+   "kind": "point",
+   "via": "Av. Aquiles Serdán",
+   "ubicacion": "Av. Aquiles Serdán y Av. Tezozomoc",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.489679,
+   "lon": -99.194411
+  },
+  {
+   "id": "43",
+   "kind": "point",
+   "via": "Eje Central",
+   "ubicacion": "Eje Central Lázaro Cárdenas y Avenida Hidalgo",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.435918,
+   "lon": -99.140692
+  },
+  {
+   "id": "44",
+   "kind": "point",
+   "via": "Eje Central",
+   "ubicacion": "Eje Central y Margarita Maza de Juarez",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.508407,
+   "lon": -99.151726
+  },
+  {
+   "id": "45",
+   "kind": "point",
+   "via": "Calz. Gral. Ignacio Zaragoza",
+   "ubicacion": "Calz Gral. Ignacio Zaragoza y Circuito Bicentenario Boulevard Puerto Aéreo",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.419915,
+   "lon": -99.096795
+  },
+  {
+   "id": "46",
+   "kind": "point",
+   "via": "Av. Cuitláhuac",
+   "ubicacion": "Av. Cuitláhuac",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.473673,
+   "lon": -99.15889
+  },
+  {
+   "id": "47",
+   "kind": "point",
+   "via": "Av. Paseo de la Reforma",
+   "ubicacion": "Av. Paseo de la Reforma y Estela de Luz",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.423585,
+   "lon": -99.175399
+  },
+  {
+   "id": "48",
+   "kind": "point",
+   "via": "Av. Paseo de la Reforma",
+   "ubicacion": "Av. Paseo de la Reforma e Ignacio Allende",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.445922,
+   "lon": -99.137033
+  },
+  {
+   "id": "49",
+   "kind": "point",
+   "via": "Av. Chapultepec",
+   "ubicacion": "Av. Chapultepec y Guaymas",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.425332,
+   "lon": -99.155628
+  },
+  {
+   "id": "50",
+   "kind": "point",
+   "via": "Fray Servando Teresa de Mier",
+   "ubicacion": "Fray Servando Teresa de Mier y Cucurpe",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.421521,
+   "lon": -99.118488
+  },
+  {
+   "id": "51",
+   "kind": "point",
+   "via": "Eje Central Lázaro Cárdenas",
+   "ubicacion": "Eje Central Lázaro Cárdenas y Fortuna",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.486666,
+   "lon": -99.143201
+  },
+  {
+   "id": "52",
+   "kind": "point",
+   "via": "Viaducto Río de la Piedad",
+   "ubicacion": "Viaducto Río de la Piedad y 1ro de Mayo",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.405605,
+   "lon": -99.119721
+  },
+  {
+   "id": "53",
+   "kind": "point",
+   "via": "Eje 3 Sur José Peón",
+   "ubicacion": "Eje 3 Sur José Peón y Contreras y José María Bustillos",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.407352,
+   "lon": -99.141146
+  },
+  {
+   "id": "54",
+   "kind": "point",
+   "via": "Anillo Periférico Canal de Garay",
+   "ubicacion": "Anillo Periférico Canal de Garay y Lebrija",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.323534,
+   "lon": -99.071847
+  },
+  {
+   "id": "55",
+   "kind": "point",
+   "via": "Anillo Periférico",
+   "ubicacion": "Anillo Periférico y Embarcadero del Parque Ecológico de Xochimilco",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.297007,
+   "lon": -99.095585
+  },
+  {
+   "id": "56",
+   "kind": "point",
+   "via": "Calz. Vallejo",
+   "ubicacion": "Calz. Vallejo y Cuauhtémoc",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.469811,
+   "lon": -99.144728
+  },
+  {
+   "id": "57",
+   "kind": "point",
+   "via": "Calz. Vallejo",
+   "ubicacion": "Calz. Vallejo y Calle Pino Suárez",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.511921,
+   "lon": -99.160748
+  },
+  {
+   "id": "58",
+   "kind": "point",
+   "via": "Eje 5 Av. Montevideo",
+   "ubicacion": "Eje 5 Av. Montevideo y Pulacayo",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.489519,
+   "lon": -99.129903
+  },
+  {
+   "id": "59",
+   "kind": "point",
+   "via": "Eje 5 Av. Montevideo",
+   "ubicacion": "Eje 5 Av. Montevideo y Nte. 31-A",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.494351,
+   "lon": -99.150265
+  },
+  {
+   "id": "60",
+   "kind": "point",
+   "via": "Av. Calzada Ignacio Zaragoza",
+   "ubicacion": "Av. Calzada Ignacio Zaragoza y Azcárraga Vidaurreta",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.388937,
+   "lon": -99.042392
+  },
+  {
+   "id": "61",
+   "kind": "point",
+   "via": "Calz. Ignacio Zaragoza",
+   "ubicacion": "Calz. Ignacio Zaragoza y Anselmo de la Portilla",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.422735,
+   "lon": -99.101904
+  },
+  {
+   "id": "62",
+   "kind": "point",
+   "via": "Eje 8 Sur Ermita Iztapalapa",
+   "ubicacion": "Eje 8 Sur Ermita Iztapalapa y Rocío",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.3428,
+   "lon": -99.056465
+  },
+  {
+   "id": "63",
+   "kind": "point",
+   "via": "Av. Ejército Nacional",
+   "ubicacion": "Av. Ejército Nacional y Calle Luis Vives",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.438703,
+   "lon": -99.209771
+  },
+  {
+   "id": "64",
+   "kind": "point",
+   "via": "Calz. De Tlalpan",
+   "ubicacion": "Calz. De Tlalpan y Calle Atletas",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.35447,
+   "lon": -99.144528
+  },
+  {
+   "id": "65",
+   "kind": "point",
+   "via": "Calz. De Tlalpan",
+   "ubicacion": "Calz. De Tlalpan y Museo",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.328757,
+   "lon": -99.139836
+  },
+  {
+   "id": "66",
+   "kind": "point",
+   "via": "Av. Revolución",
+   "ubicacion": "Av. Revolución y Calle 13",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.39065,
+   "lon": -99.18592
+  },
+  {
+   "id": "67",
+   "kind": "point",
+   "via": "Eje 2 Nte. Manuel González",
+   "ubicacion": "Eje 2 Nte. Manuel González y Calle General Ignacio Zaragoza",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.456545,
+   "lon": -99.146357
+  },
+  {
+   "id": "68",
+   "kind": "point",
+   "via": "Av. Canal del Nte.",
+   "ubicacion": "Av. Canal del Nte. y Tenochtitlán",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.452623,
+   "lon": -99.127327
+  },
+  {
+   "id": "69",
+   "kind": "point",
+   "via": "Eje 1 Nte. José Antonio Álzate",
+   "ubicacion": "Eje 1 Nte. José Antonio Álzate y Naranjo",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.447244,
+   "lon": -99.159553
+  },
+  {
+   "id": "70",
+   "kind": "point",
+   "via": "Eje 1 Nte. Mosqueta",
+   "ubicacion": "Eje 1 Nte. Mosqueta y Soto",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.44478,
+   "lon": -99.144069
+  },
+  {
+   "id": "71",
+   "kind": "point",
+   "via": "Eje Central Lázaro Cárdenas",
+   "ubicacion": "Eje Central Lázaro Cárdenas y Toribio Medina",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.40712,
+   "lon": -99.144644
+  },
+  {
+   "id": "72",
+   "kind": "point",
+   "via": "Circuito Bicentenario Calz. Melchor Ocampo",
+   "ubicacion": "Circuito Bicentenario Calz. Melchor Ocampo y Nezahualpilli",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.44046,
+   "lon": -99.167538
+  },
+  {
+   "id": "73",
+   "kind": "point",
+   "via": "Circuito Bicentenario Melchor Ocampo",
+   "ubicacion": "Circuito Bicentenario Melchor Ocampo y Río Duero",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.42859,
+   "lon": -99.174175
+  },
+  {
+   "id": "74",
+   "kind": "point",
+   "via": "Circuito Bicentenario Instituto Técnico Industrial",
+   "ubicacion": "Circuito Bicentenario Instituto Técnico Industrial y Calle Eligio Ancona",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.45334,
+   "lon": -99.163946
+  },
+  {
+   "id": "75",
+   "kind": "point",
+   "via": "Circuito Bicentenario Av. Río Consulado",
+   "ubicacion": "Circuito Bicentenario Av. Río Consulado y Cantón",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.451117,
+   "lon": -99.096282
+  },
+  {
+   "id": "76",
+   "kind": "point",
+   "via": "Circuito Bicentenario Av. Río Consulado",
+   "ubicacion": "Circuito Bicentenario Av. Río Consulado y Av. Encarnación Ortíz",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.463576,
+   "lon": -99.148482
+  },
+  {
+   "id": "77",
+   "kind": "point",
+   "via": "Circuito Bicentenario Av. Río Consulado",
+   "ubicacion": "Circuito Bicentenario Av. Río Consulado y Av. Congreso de la Unión",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.456117,
+   "lon": -99.11441
+  },
+  {
+   "id": "78",
+   "kind": "point",
+   "via": "Av. Constituyentes",
+   "ubicacion": "Av. Constituyentes y Camino de los Toros",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.406295,
+   "lon": -99.202253
+  },
+  {
+   "id": "79",
+   "kind": "point",
+   "via": "Av.608",
+   "ubicacion": "Av.608 y Av. 508",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.453727,
+   "lon": -99.075504
+  },
+  {
+   "id": "80",
+   "kind": "point",
+   "via": "Av. Oceanía",
+   "ubicacion": "Av. Oceanía y Pablo R. Sidar",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.439186,
+   "lon": -99.097219
+  },
+  {
+   "id": "81",
+   "kind": "point",
+   "via": "Av. Insurgentes Nte.",
+   "ubicacion": "Av. Insurgentes Nte. y Pte. 112",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.473586,
+   "lon": -99.134751
+  },
+  {
+   "id": "82",
+   "kind": "point",
+   "via": "Av. Insurgentes Nte.",
+   "ubicacion": "Av. Insurgentes Nte. y Av. Ricarte",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.484079,
+   "lon": -99.126609
+  },
+  {
+   "id": "83",
+   "kind": "point",
+   "via": "Circuito Bicentenario Boulebard Puerto Aereo",
+   "ubicacion": "Circuito Bicentenario Boulebard Puerto Aereo y Norte 25",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.437568,
+   "lon": -99.08614
+  },
+  {
+   "id": "84",
+   "kind": "point",
+   "via": "Calz. Ignacio Zaragoza",
+   "ubicacion": "Calz. Ignacio Zaragoza y Primavera",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.396018,
+   "lon": -99.055086
+  },
+  {
+   "id": "85",
+   "kind": "point",
+   "via": "Circuito Bicentenario Av. Rio Churubusco",
+   "ubicacion": "Circuito Bicentenario Av. Rio Churubusco y Gerentes",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.37929,
+   "lon": -99.095667
+  },
+  {
+   "id": "86",
+   "kind": "point",
+   "via": "Periférico 2P S-N",
+   "ubicacion": "Periférico 2P S-N Aurelio Rivera/Pino",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.343164,
+   "lon": -99.202734
+  },
+  {
+   "id": "87",
+   "kind": "point",
+   "via": "Periférico 2P S-N",
+   "ubicacion": "Periférico 2P S-N Calz. Catarina y Av. León Felipe",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.350306,
+   "lon": -99.200777
+  },
+  {
+   "id": "88",
+   "kind": "point",
+   "via": "Periférico 2P S-N",
+   "ubicacion": "Periférico 2P S-N/Cda las Flores y Calz de las Águilas",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.359391,
+   "lon": -99.193215
+  },
+  {
+   "id": "89",
+   "kind": "point",
+   "via": "Periférico 2P S-N",
+   "ubicacion": "Periférico 2P S-N / Etna y Ajusco",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.359411,
+   "lon": -99.193844
+  },
+  {
+   "id": "90",
+   "kind": "point",
+   "via": "Periférico 2P S-N",
+   "ubicacion": "Periférico 2P S-N / Río San Ángel y Rinc. Atlamaya",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.354244,
+   "lon": -99.199933
+  },
+  {
+   "id": "91",
+   "kind": "point",
+   "via": "Periférico 2P S-N",
+   "ubicacion": "Periférico 2P S-N / Miguel Cabrera y La Castañeda",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.371011,
+   "lon": -99.191443
+  },
+  {
+   "id": "92",
+   "kind": "point",
+   "via": "Periférico 2P S-N",
+   "ubicacion": "Periférico 2P S-N / Dr. Glez. Herrejón / Lomas de Plateros",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.372751,
+   "lon": -99.192123
+  },
+  {
+   "id": "93",
+   "kind": "point",
+   "via": "Autopista Urbana Norte (AUN)",
+   "ubicacion": "AUN / Deportivo Israelita /Ing. Zapadores y Av. del Conscripto",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.447925,
+   "lon": -99.220759
+  },
+  {
+   "id": "94",
+   "kind": "point",
+   "via": "Autopista Urbana Norte (AUN)",
+   "ubicacion": "AUN /Gral. Juan Cabral y Batalla de Celaya",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.438765,
+   "lon": -99.214277
+  },
+  {
+   "id": "95",
+   "kind": "point",
+   "via": "Autopista Urbana Norte (AUN)",
+   "ubicacion": "AUN / Fernando Alencastre y Av. de los Constituyentes",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.419281,
+   "lon": -99.195513
+  },
+  {
+   "id": "96",
+   "kind": "point",
+   "via": "Autopista Urbana Norte (AUN)",
+   "ubicacion": "AUN / Calle 16 y Av. San Antonio",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.384747,
+   "lon": -99.193137
+  },
+  {
+   "id": "97",
+   "kind": "point",
+   "via": "Autopista Urbana Norte (AUN)",
+   "ubicacion": "AUN / Av. Río Becerra y 11 de Abril",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.395246,
+   "lon": -99.188713
+  },
+  {
+   "id": "98",
+   "kind": "point",
+   "via": "Autopista Urbana Norte (AUN)",
+   "ubicacion": "AUN / Gobernador José Ceballos y Av. Constituyentes",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.410003,
+   "lon": -99.192115
+  },
+  {
+   "id": "99",
+   "kind": "point",
+   "via": "Autopista Urbana Norte (AUN)",
+   "ubicacion": "AUN / Av. Ejército Nacional y Miguel de Cervantes Saavedra",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.410003,
+   "lon": -99.192115
+  },
+  {
+   "id": "127",
+   "kind": "point",
+   "via": "Paseo de la Reforma - Eje 1 Poniente - Juárez",
+   "ubicacion": "Eje 1 Poniente",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.435965,
+   "lon": -99.149726
+  },
+  {
+   "id": "128",
+   "kind": "point",
+   "via": "Av. Hidalgo - Paseo de la Reforma y Zarco",
+   "ubicacion": "Av. Hidalgo",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.437403,
+   "lon": -99.145792
+  },
+  {
+   "id": "129",
+   "kind": "point",
+   "via": "Av. Revolucion - Eje 10 Sur Loreto",
+   "ubicacion": "Av. Revolución",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.338837,
+   "lon": -99.192118
+  },
+  {
+   "id": "130",
+   "kind": "point",
+   "via": "Eje 8 Sur y Av. Universidad",
+   "ubicacion": "Eje 8 Sur",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.366426,
+   "lon": -99.167849
+  },
+  {
+   "id": "131",
+   "kind": "point",
+   "via": "Eje 7 Sur Municipio Libre y Division del Norte",
+   "ubicacion": "Eje 7 Sur",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.370331,
+   "lon": -99.156549
+  },
+  {
+   "id": "132",
+   "kind": "point",
+   "via": "Eje 2 Oriente La viga y Circuito Bicentenario Rio Churubusco",
+   "ubicacion": "Eje 2 Oriente",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.368829,
+   "lon": -99.122408
+  },
+  {
+   "id": "133",
+   "kind": "point",
+   "via": "San Lorenzo y Eje 8 Sur",
+   "ubicacion": "San Lorenzo",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.350968,
+   "lon": -99.07478
+  },
+  {
+   "id": "134",
+   "kind": "point",
+   "via": "Calz. Gral. Mariano Escobedo y Laguna de Términos",
+   "ubicacion": "Calz. Gral. Mariano Escobedo",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.443364,
+   "lon": -99.183073
+  },
+  {
+   "id": "135",
+   "kind": "point",
+   "via": "Av. Tláhuac y Ganaderos",
+   "ubicacion": "Av. Tláhuac",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.349157,
+   "lon": -99.106869
+  },
+  {
+   "id": "136",
+   "kind": "point",
+   "via": "Av. Rivera de San Cosme y Santa María La Rivera",
+   "ubicacion": "Av. San Cosme",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.440977,
+   "lon": -99.15837
+  },
+  {
+   "id": "137",
+   "kind": "point",
+   "via": "Eje Central Lázaro Cárdenas y Circuito Bicentenario Paseo de las Jacarandas",
+   "ubicacion": "Eje Central Lázaro Cárdenas",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.464898,
+   "lon": -99.137374
+  },
+  {
+   "id": "138",
+   "kind": "point",
+   "via": "Circuito Bicentenario Av. Rio Consulado y Av. Ing. Eduardo Molina",
+   "ubicacion": "Circuito Bicentenario Av. Rio Consulado",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.452315,
+   "lon": -99.108822
+  },
+  {
+   "id": "100",
+   "kind": "segment",
+   "via": "Av. Paseo de la Reforma",
+   "ubicacion": "Entre Calle Niza y Glorieta de Colón",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.42911,
+   "lon": -99.163338,
+   "path": [
+    [
+     19.42911,
+     -99.163338
+    ],
+    [
+     19.431168,
+     -99.158894
+    ],
+    [
+     19.432991,
+     -99.155042
+    ]
+   ]
+  },
+  {
+   "id": "101",
+   "kind": "segment",
+   "via": "Eje Central",
+   "ubicacion": "Entre Av. Paseo de la Reforma y Circuito Bicentenario",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.444753,
+   "lon": -99.139229,
+   "path": [
+    [
+     19.444753,
+     -99.139229
+    ],
+    [
+     19.446731,
+     -99.138914
+    ],
+    [
+     19.447625,
+     -99.138786
+    ],
+    [
+     19.449945,
+     -99.138411
+    ],
+    [
+     19.453684,
+     -99.138354
+    ],
+    [
+     19.45482,
+     -99.138354
+    ],
+    [
+     19.456348,
+     -99.138003
+    ],
+    [
+     19.456658,
+     -99.137941
+    ],
+    [
+     19.46051,
+     -99.137682
+    ],
+    [
+     19.4649,
+     -99.137466
+    ]
+   ]
+  },
+  {
+   "id": "102",
+   "kind": "segment",
+   "via": "Eje 3 Sur",
+   "ubicacion": "Entre Eje 2 Oriente y Eje 1 Oriente",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.409119,
+   "lon": -99.121728,
+   "path": [
+    [
+     19.409119,
+     -99.121728
+    ],
+    [
+     19.408858,
+     -99.125361
+    ],
+    [
+     19.409039,
+     -99.127564
+    ]
+   ]
+  },
+  {
+   "id": "103",
+   "kind": "segment",
+   "via": "Eje 3 Sur",
+   "ubicacion": "Entre Av. Insurgentes y Circuito Bicentenario",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.405915,
+   "lon": -99.16848,
+   "path": [
+    [
+     19.405915,
+     -99.16848
+    ],
+    [
+     19.405781,
+     -99.172983
+    ],
+    [
+     19.405605,
+     -99.176995
+    ],
+    [
+     19.405711,
+     -99.177439
+    ],
+    [
+     19.407916,
+     -99.184215
+    ]
+   ]
+  },
+  {
+   "id": "104",
+   "kind": "segment",
+   "via": "Eje 2 Norte",
+   "ubicacion": "Entre Florencio Constantino y Av. Insurgentes",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.453766,
+   "lon": -99.133972,
+   "path": [
+    [
+     19.453766,
+     -99.133972
+    ],
+    [
+     19.454159,
+     -99.135724
+    ],
+    [
+     19.454742,
+     -99.138374
+    ],
+    [
+     19.455755,
+     -99.142774
+    ],
+    [
+     19.456803,
+     -99.147396
+    ],
+    [
+     19.457118,
+     -99.148496
+    ]
+   ]
+  },
+  {
+   "id": "105",
+   "kind": "segment",
+   "via": "Calz. Vallejo",
+   "ubicacion": "Entre Eje 5 Norte y Eje 4 Norte",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.495186,
+   "lon": -99.154181,
+   "path": [
+    [
+     19.495186,
+     -99.154181
+    ],
+    [
+     19.488855,
+     -99.151806
+    ]
+   ]
+  },
+  {
+   "id": "106",
+   "kind": "segment",
+   "via": "Calz. Ermita Iztapalapa",
+   "ubicacion": "Entre Calle 39 y Calle 17",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.343736,
+   "lon": -99.036013,
+   "path": [
+    [
+     19.343736,
+     -99.036013
+    ],
+    [
+     19.34346,
+     -99.038938
+    ],
+    [
+     19.343302,
+     -99.040665
+    ]
+   ]
+  },
+  {
+   "id": "107",
+   "kind": "segment",
+   "via": "Calz. Ermita Iztapalapa",
+   "ubicacion": "Entre Av. de las Palmas y Eje 6 Sur",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.345381,
+   "lon": -99.020952,
+   "path": [
+    [
+     19.345381,
+     -99.020952
+    ],
+    [
+     19.345542,
+     -99.020663
+    ],
+    [
+     19.345835,
+     -99.020246
+    ],
+    [
+     19.345926,
+     -99.02014
+    ],
+    [
+     19.346155,
+     -99.019866
+    ],
+    [
+     19.346496,
+     -99.01958
+    ],
+    [
+     19.346984,
+     -99.019244
+    ],
+    [
+     19.348087,
+     -99.01871
+    ],
+    [
+     19.34922,
+     -99.018167
+    ],
+    [
+     19.350041,
+     -99.017803
+    ],
+    [
+     19.350436,
+     -99.017581
+    ],
+    [
+     19.350731,
+     -99.017349
+    ],
+    [
+     19.351159,
+     -99.016969
+    ],
+    [
+     19.351412,
+     -99.01668
+    ],
+    [
+     19.351686,
+     -99.016303
+    ],
+    [
+     19.351996,
+     -99.015818
+    ],
+    [
+     19.352404,
+     -99.014955
+    ]
+   ]
+  },
+  {
+   "id": "108",
+   "kind": "segment",
+   "via": "Ejercito Nacional",
+   "ubicacion": "Entre Arquimides y Lago Victoria",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.437998,
+   "lon": -99.190436,
+   "path": [
+    [
+     19.437998,
+     -99.190436
+    ],
+    [
+     19.438009,
+     -99.190826
+    ],
+    [
+     19.438112,
+     -99.193787
+    ]
+   ]
+  },
+  {
+   "id": "109",
+   "kind": "segment",
+   "via": "Ejercito Nacional",
+   "ubicacion": "Entre Lago Victoria y Moliere",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.438112,
+   "lon": -99.193813,
+   "path": [
+    [
+     19.438112,
+     -99.193813
+    ],
+    [
+     19.438476,
+     -99.200869
+    ]
+   ]
+  },
+  {
+   "id": "110",
+   "kind": "segment",
+   "via": "Calz. de Tlalpan",
+   "ubicacion": "Entre Eje 5 Sur y Viaducto",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.382649,
+   "lon": -99.139628,
+   "path": [
+    [
+     19.382649,
+     -99.139628
+    ],
+    [
+     19.402829,
+     -99.136488
+    ]
+   ]
+  },
+  {
+   "id": "111",
+   "kind": "segment",
+   "via": "Calz. de Tlalpan",
+   "ubicacion": "Entre Calle Fernando Ramírez y Viaducto",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.412696,
+   "lon": -99.135154,
+   "path": [
+    [
+     19.412696,
+     -99.135154
+    ],
+    [
+     19.412114,
+     -99.135222
+    ],
+    [
+     19.410117,
+     -99.135522
+    ],
+    [
+     19.408045,
+     -99.135838
+    ],
+    [
+     19.40364,
+     -99.136519
+    ]
+   ]
+  },
+  {
+   "id": "112",
+   "kind": "segment",
+   "via": "Calz. de Tlalpan",
+   "ubicacion": "Entre Viaducto y Eje 5 Sur",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.402819,
+   "lon": -99.136695,
+   "path": [
+    [
+     19.402819,
+     -99.136695
+    ],
+    [
+     19.382719,
+     -99.139785
+    ]
+   ]
+  },
+  {
+   "id": "113",
+   "kind": "segment",
+   "via": "Av. Revolución",
+   "ubicacion": "Entre Benjamin Franklin y Viaducto",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.407813,
+   "lon": -99.184301,
+   "path": [
+    [
+     19.407813,
+     -99.184301
+    ],
+    [
+     19.406305,
+     -99.184363
+    ],
+    [
+     19.399824,
+     -99.184941
+    ]
+   ]
+  },
+  {
+   "id": "114",
+   "kind": "segment",
+   "via": "Av. Revolución",
+   "ubicacion": "Entre Av. La Paz y Eje 10 Sur",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.338678,
+   "lon": -99.192083,
+   "path": [
+    [
+     19.338678,
+     -99.192083
+    ],
+    [
+     19.342295,
+     -99.190733
+    ],
+    [
+     19.343734,
+     -99.19034
+    ],
+    [
+     19.345624,
+     -99.189881
+    ],
+    [
+     19.345949,
+     -99.189896
+    ],
+    [
+     19.346285,
+     -99.189979
+    ]
+   ]
+  },
+  {
+   "id": "115",
+   "kind": "segment",
+   "via": "Eje 3 Norte",
+   "ubicacion": "Entre Gran Canal y Eje 1 Oriente",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.459041,
+   "lon": -99.098564,
+   "path": [
+    [
+     19.459041,
+     -99.098564
+    ],
+    [
+     19.462098,
+     -99.107224
+    ],
+    [
+     19.465878,
+     -99.117996
+    ]
+   ]
+  },
+  {
+   "id": "116",
+   "kind": "segment",
+   "via": "Eje 3 Norte",
+   "ubicacion": "Entre Calz. de los Misterios y Vallejo",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.467939,
+   "lon": -99.123826,
+   "path": [
+    [
+     19.467939,
+     -99.123826
+    ],
+    [
+     19.468223,
+     -99.124601
+    ],
+    [
+     19.468409,
+     -99.1252
+    ],
+    [
+     19.468512,
+     -99.125613
+    ],
+    [
+     19.4686,
+     -99.126026
+    ],
+    [
+     19.468739,
+     -99.126641
+    ],
+    [
+     19.469163,
+     -99.128433
+    ],
+    [
+     19.470226,
+     -99.132801
+    ],
+    [
+     19.472085,
+     -99.140568
+    ],
+    [
+     19.473201,
+     -99.145907
+    ]
+   ]
+  },
+  {
+   "id": "117",
+   "kind": "segment",
+   "via": "Eje 3 Norte",
+   "ubicacion": "Entre Av. Ceylan y Mariano Escobedo",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.473087,
+   "lon": -99.161368,
+   "path": [
+    [
+     19.473087,
+     -99.161368
+    ],
+    [
+     19.468409,
+     -99.175982
+    ]
+   ]
+  },
+  {
+   "id": "118",
+   "kind": "segment",
+   "via": "Eje 1 Norte",
+   "ubicacion": "Entre Av. del Trabajo y Congreso de la Unión",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.442669,
+   "lon": -99.123084,
+   "path": [
+    [
+     19.442669,
+     -99.123084
+    ],
+    [
+     19.442625,
+     -99.123018
+    ],
+    [
+     19.442534,
+     -99.122875
+    ],
+    [
+     19.442338,
+     -99.12257
+    ],
+    [
+     19.442185,
+     -99.122352
+    ],
+    [
+     19.442028,
+     -99.122182
+    ],
+    [
+     19.441853,
+     -99.122038
+    ],
+    [
+     19.440172,
+     -99.120557
+    ],
+    [
+     19.438713,
+     -99.119202
+    ],
+    [
+     19.438482,
+     -99.119014
+    ],
+    [
+     19.438334,
+     -99.11887
+    ],
+    [
+     19.438255,
+     -99.118722
+    ],
+    [
+     19.438212,
+     -99.118531
+    ]
+   ]
+  },
+  {
+   "id": "119",
+   "kind": "segment",
+   "via": "Calz. de los Misterios",
+   "ubicacion": "Entre Calle Hernández y Eje 2 Norte",
+   "sentido": "Norte a sur",
+   "heading": 180.0,
+   "lat": 19.480504,
+   "lon": -99.120446,
+   "path": [
+    [
+     19.480504,
+     -99.120446
+    ],
+    [
+     19.480122,
+     -99.120585
+    ],
+    [
+     19.478662,
+     -99.121133
+    ],
+    [
+     19.473748,
+     -99.122951
+    ],
+    [
+     19.472212,
+     -99.123552
+    ],
+    [
+     19.462654,
+     -99.127079
+    ],
+    [
+     19.456012,
+     -99.129747
+    ],
+    [
+     19.454692,
+     -99.130314
+    ],
+    [
+     19.453181,
+     -99.130954
+    ]
+   ]
+  },
+  {
+   "id": "120",
+   "kind": "segment",
+   "via": "Puente de Alvarado -San Cosme",
+   "ubicacion": "Entre Av. Guerrero y Av. Insurgentes",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.437976,
+   "lon": -99.149222,
+   "path": [
+    [
+     19.437976,
+     -99.149222
+    ],
+    [
+     19.438434,
+     -99.151304
+    ],
+    [
+     19.438935,
+     -99.153374
+    ],
+    [
+     19.439882,
+     -99.155738
+    ]
+   ]
+  },
+  {
+   "id": "121",
+   "kind": "segment",
+   "via": "Puente de Alvarado -San Cosme",
+   "ubicacion": "Entre Circuito Bicentenario y Av. Insurgentes",
+   "sentido": "Poniente a oriente",
+   "heading": 90.0,
+   "lat": 19.443622,
+   "lon": -99.165786,
+   "path": [
+    [
+     19.443622,
+     -99.165786
+    ],
+    [
+     19.4431,
+     -99.164954
+    ],
+    [
+     19.442703,
+     -99.163374
+    ],
+    [
+     19.442537,
+     -99.162682
+    ],
+    [
+     19.44245,
+     -99.162305
+    ],
+    [
+     19.441732,
+     -99.1604
+    ],
+    [
+     19.43978,
+     -99.15585
+    ]
+   ]
+  },
+  {
+   "id": "122",
+   "kind": "segment",
+   "via": "Eje 5 Norte",
+   "ubicacion": "Entre Eje Central y Calle Chosica",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.491245,
+   "lon": -99.135626,
+   "path": [
+    [
+     19.491245,
+     -99.135626
+    ],
+    [
+     19.491324,
+     -99.135973
+    ],
+    [
+     19.491445,
+     -99.136468
+    ],
+    [
+     19.491566,
+     -99.136963
+    ],
+    [
+     19.491737,
+     -99.137714
+    ],
+    [
+     19.491839,
+     -99.138072
+    ],
+    [
+     19.491897,
+     -99.138382
+    ],
+    [
+     19.492086,
+     -99.139536
+    ],
+    [
+     19.492142,
+     -99.139936
+    ],
+    [
+     19.492191,
+     -99.140247
+    ],
+    [
+     19.492229,
+     -99.140496
+    ],
+    [
+     19.492262,
+     -99.140684
+    ],
+    [
+     19.492297,
+     -99.140884
+    ],
+    [
+     19.492336,
+     -99.141121
+    ],
+    [
+     19.492362,
+     -99.141321
+    ],
+    [
+     19.493024,
+     -99.144348
+    ],
+    [
+     19.493461,
+     -99.146307
+    ],
+    [
+     19.495248,
+     -99.154115
+    ]
+   ]
+  },
+  {
+   "id": "123",
+   "kind": "segment",
+   "via": "Circuito Bicentenario Blvd. Puerto Aéreo",
+   "ubicacion": "Entre Calle 9 y Av. 12",
+   "sentido": "Sur a norte",
+   "heading": 0.0,
+   "lat": 19.412727,
+   "lon": -99.097773,
+   "path": [
+    [
+     19.412727,
+     -99.097773
+    ],
+    [
+     19.41459,
+     -99.098048
+    ]
+   ]
+  },
+  {
+   "id": "124",
+   "kind": "segment",
+   "via": "Av. Chapultepec - Río de la Loza",
+   "ubicacion": "Entre Av. Cuauhtémoc y Av. Dr. José María Vértiz",
+   "sentido": "Ambos sentidos",
+   "heading": null,
+   "lat": 19.427172,
+   "lon": -99.146146,
+   "path": [
+    [
+     19.427172,
+     -99.146146
+    ],
+    [
+     19.427258,
+     -99.147365
+    ],
+    [
+     19.4273,
+     -99.148294
+    ],
+    [
+     19.427117,
+     -99.149001
+    ],
+    [
+     19.425959,
+     -99.153395
+    ],
+    [
+     19.425738,
+     -99.153885
+    ],
+    [
+     19.425756,
+     -99.153352
+    ],
+    [
+     19.425677,
+     -99.152187
+    ],
+    [
+     19.425609,
+     -99.151115
+    ],
+    [
+     19.425481,
+     -99.149142
+    ],
+    [
+     19.42522,
+     -99.146434
+    ]
+   ]
+  },
+  {
+   "id": "125",
+   "kind": "segment",
+   "via": "Miguel Ángel de Quevedo - Taxqueña - Canal de Miramontes",
+   "ubicacion": "Entre Av. Melchor Ocampo y Calle Cerro del Sombrero",
+   "sentido": "Ambos sentidos",
+   "heading": null,
+   "lat": 19.345476,
+   "lon": -99.171111,
+   "path": [
+    [
+     19.345476,
+     -99.171111
+    ],
+    [
+     19.345292,
+     -99.169451
+    ],
+    [
+     19.345071,
+     -99.167619
+    ],
+    [
+     19.344866,
+     -99.165995
+    ],
+    [
+     19.344597,
+     -99.163703
+    ],
+    [
+     19.344401,
+     -99.162165
+    ],
+    [
+     19.344275,
+     -99.161219
+    ],
+    [
+     19.343662,
+     -99.156195
+    ],
+    [
+     19.343613,
+     -99.155778
+    ],
+    [
+     19.343558,
+     -99.155343
+    ],
+    [
+     19.343463,
+     -99.154785
+    ],
+    [
+     19.343296,
+     -99.153511
+    ],
+    [
+     19.342831,
+     -99.150137
+    ],
+    [
+     19.342648,
+     -99.148833
+    ],
+    [
+     19.342195,
+     -99.145831
+    ],
+    [
+     19.341974,
+     -99.144054
+    ],
+    [
+     19.341607,
+     -99.140819
+    ]
+   ]
+  },
+  {
+   "id": "126",
+   "kind": "segment",
+   "via": "Viaducto Miguel Aleman",
+   "ubicacion": "Entre Eje Central Lázaro Cárdenas y Av. Doctor José María Vértiz",
+   "sentido": "Oriente a poniente",
+   "heading": 270.0,
+   "lat": 19.403935,
+   "lon": -99.145007,
+   "path": [
+    [
+     19.403935,
+     -99.145007
+    ],
+    [
+     19.404045,
+     -99.147084
+    ],
+    [
+     19.404039,
+     -99.147261
+    ],
+    [
+     19.404057,
+     -99.147623
+    ],
+    [
+     19.404063,
+     -99.148039
+    ],
+    [
+     19.404076,
+     -99.148732
+    ],
+    [
+     19.4041,
+     -99.150172
+    ]
+   ]
+  }
+ ]
+}
